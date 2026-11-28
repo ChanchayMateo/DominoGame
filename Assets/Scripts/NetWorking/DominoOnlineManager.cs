@@ -390,6 +390,8 @@ public class DominoOnlineManager : MonoBehaviourPunCallbacks
         opponentTileCount = GetOpponentTileCount(
             PhotonNetwork.LocalPlayer.ActorNumber
         );
+
+        gameManager.NotifyOnlineStateChanged();
     }
     public void SalirTodosAlMenu()
     {

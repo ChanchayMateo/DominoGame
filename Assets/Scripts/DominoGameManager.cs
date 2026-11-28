@@ -462,6 +462,11 @@ public class DominoGameManager : MonoBehaviour
         OnMessage?.Invoke(message);
     }
 
+    public void NotifyOnlineStateChanged()
+    {
+        OnOnlineStateChanged?.Invoke();
+    }
+
     // JUGADORES ONLINE
 
     public DominoPlayer GetPlayerByActorNumber(int actorNumber)
