@@ -183,4 +183,9 @@ public class DominoMenuController : MonoBehaviourPunCallbacks
     {
         UpdateRoomUI();
     }
+    public void ExitGame()
+    {
+        Debug.Log("Cerrando el juego...");
+        Application.Quit();
+    }
 }
